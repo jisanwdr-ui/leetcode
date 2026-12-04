@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/jisanwdr-ui/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jisanwdr-ui/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jisanwdr-ui/leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0118-pascals-triangle](https://github.com/jisanwdr-ui/leetcode/tree/main/0118-pascals-triangle/) | Easy |
 | [0217-contains-duplicate](https://github.com/jisanwdr-ui/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/jisanwdr-ui/leetcode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/jisanwdr-ui/leetcode/tree/main/0268-missing-number/) | Easy |
@@ -140,5 +141,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0118-pascals-triangle](https://github.com/jisanwdr-ui/leetcode/tree/main/0118-pascals-triangle/) | Easy |
 | [0338-counting-bits](https://github.com/jisanwdr-ui/leetcode/tree/main/0338-counting-bits/) | Easy |
 <!---LeetCode Topics End-->
