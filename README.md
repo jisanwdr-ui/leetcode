@@ -120,10 +120,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/jisanwdr-ui/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0203-remove-linked-list-elements](https://github.com/jisanwdr-ui/leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/jisanwdr-ui/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0203-remove-linked-list-elements](https://github.com/jisanwdr-ui/leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
