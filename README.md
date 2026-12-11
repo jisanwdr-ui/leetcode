@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0415-add-strings](https://github.com/jisanwdr-ui/leetcode/tree/main/0415-add-strings/) | Easy |
 | [2974-minimum-number-game](https://github.com/jisanwdr-ui/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -50,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0058-length-of-last-word](https://github.com/jisanwdr-ui/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/jisanwdr-ui/leetcode/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0242-valid-anagram](https://github.com/jisanwdr-ui/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0415-add-strings](https://github.com/jisanwdr-ui/leetcode/tree/main/0415-add-strings/) | Easy |
 | [0520-detect-capital](https://github.com/jisanwdr-ui/leetcode/tree/main/0520-detect-capital/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/jisanwdr-ui/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/jisanwdr-ui/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -82,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0171-excel-sheet-column-number](https://github.com/jisanwdr-ui/leetcode/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0268-missing-number](https://github.com/jisanwdr-ui/leetcode/tree/main/0268-missing-number/) | Easy |
+| [0415-add-strings](https://github.com/jisanwdr-ui/leetcode/tree/main/0415-add-strings/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
