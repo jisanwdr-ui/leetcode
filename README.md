@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/jisanwdr-ui/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/jisanwdr-ui/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/jisanwdr-ui/leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0771-jewels-and-stones](https://github.com/jisanwdr-ui/leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/jisanwdr-ui/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0415-add-strings](https://github.com/jisanwdr-ui/leetcode/tree/main/0415-add-strings/) | Easy |
 | [0520-detect-capital](https://github.com/jisanwdr-ui/leetcode/tree/main/0520-detect-capital/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/jisanwdr-ui/leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0771-jewels-and-stones](https://github.com/jisanwdr-ui/leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/jisanwdr-ui/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1816-truncate-sentence](https://github.com/jisanwdr-ui/leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/jisanwdr-ui/leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
